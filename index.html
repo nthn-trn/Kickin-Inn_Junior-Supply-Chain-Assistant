@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoan Gia Phu Tran | Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Anton&display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background-color: #EFECEA;
+            scroll-behavior: smooth;
+        }
+        
+        .name-font {
+            font-family: 'Anton', sans-serif;
+        }
+
+        .navbar {
+            background: rgba(50, 50, 50, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .section-title {
+            color: #C72042;
+            border-bottom: 3px solid #C72042;
+            padding-bottom: 10px;
+        }
+
+        .nav-link {
+            transition: all 0.3s;
+        }
+        
+        .nav-link:hover {
+            color: #C72042;
+        }
+
+        /* Scroll Animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Skill Card Hover - Enhanced */
+        .skill-card {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 30px 60px -15px rgb(199 32 66 / 0.25);
+            border-color: #C72042;
+            background-color: #fff;
+        }
+
+        /* Typewriter */
+        .typewriter {
+            overflow: hidden;
+            border-right: .15em solid #C72042;
+            white-space: nowrap;
+            width: fit-content;
+            margin: 0 auto;
+            animation: typing 4.2s steps(38, end) forwards, blink-caret .75s step-end infinite;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #C72042; }
+        }
+
+        /* Back to Top Button */
+        #backToTop {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.2);
+        }
+        
+        #backToTop:hover {
+            transform: scale(1.1);
+            background-color: #a01a36;
+        }
+    </style>
+</head>
+<body class="bg-[#EFECEA] text-[#323232]">
+
+    <!-- Navbar -->
+    <nav class="navbar fixed top-0 left-0 right-0 z-50 text-white">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <h1 class="name-font text-2xl tracking-tight">HOAN TRAN</h1>
+            </div>
+            
+            <div class="flex items-center gap-8 text-sm font-medium">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="pt-24 pb-16 bg-gradient-to-br from-[#C72042] to-[#a01a36] text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 id="hero-name" class="name-font text-8xl tracking-tight mb-4 typewriter">HOAN GIA PHU TRAN</h1>
+            <p class="text-2xl text-white/90 animate-on-scroll visible delay-100">Junior Supply Chain Assistant Aspirant</p>
+            <div class="mt-8 flex justify-center gap-8 text-sm animate-on-scroll visible delay-200">
+                <p><i class="fas fa-map-marker-alt"></i> Bass Hill, NSW 2197</p>
+                <p><i class="fas fa-phone"></i> +61 481 570 157</p>
+                <p><i class="fas fa-envelope"></i> AnthonyT.Cuisine@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-4xl mx-auto px-6 py-12">
+
+        <!-- About -->
+        <section id="about" class="mb-20">
+            <h2 class="section-title text-4xl font-semibold mb-8 animate-on-scroll">About Me</h2>
+            <p class="text-[#323232] leading-relaxed text-[17.5px] animate-on-scroll delay-100">
+                Motivated and detail-oriented university student with hands-on experience in fast-paced hospitality environments. Strong background in inventory management, stock coordination, and operational support. 
+                Seeking a Junior Supply Chain Assistant role to apply skills in procurement, logistics, inventory control, and supply chain operations while contributing to efficient warehouse and distribution processes.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="mb-20">
+            <h2 class="section-title text-4xl font-semibold mb-8 animate-on-scroll">Education</h2>
+            <div class="space-y-10">
+                <div class="animate-on-scroll delay-100">
+                    <div class="flex justify-between">
+                        <div>
+                            <h3 class="text-2xl font-semibold">Bachelor of Advanced Computing</h3>
+                            <p class="text-lg text-[#323232]">University of Sydney • Major: Cybersecurity</p>
+                        </div>
+                        <p class="text-gray-500">Expected 2030</p>
+                    </div>
+                </div>
+                <div class="animate-on-scroll delay-200">
+                    <div class="flex justify-between">
+                        <div>
+                            <h3 class="text-2xl font-semibold">Higher School Certificate (HSC)</h3>
+                            <p class="text-lg text-[#323232]">Granville Boys High School</p>
+                        </div>
+                        <p class="text-gray-500">2023</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="mb-20">
+            <h2 class="section-title text-4xl font-semibold mb-8 animate-on-scroll">Work Experience</h2>
+            <div class="space-y-12">
+                <div class="animate-on-scroll delay-100">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-semibold">Kitchen Team Member / Cook</h3>
+                            <p class="text-[#C72042] font-medium">Kickin’Inn, Bankstown</p>
+                        </div>
+                        <p class="text-gray-500">Sep 2023 – Present</p>
+                    </div>
+                    <ul class="mt-5 list-disc pl-6 space-y-3 text-[#323232]">
+                        <li>Ensuring compliance with safe food handling procedures and workplace health and safety standards.</li>
+                        <li>Delivering high-quality service by maintaining cleanliness, efficiency, and guest satisfaction.</li>
+                        <li>Supporting kitchen operations, including cleaning, equipment checks, and reporting maintenance issues.</li>
+                        <li>Adapting quickly to dynamic service demands, demonstrating attention to detail, teamwork, and time management.</li>
+                    </ul>
+                </div>
+
+                <div class="animate-on-scroll delay-200">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-semibold">Food &amp; Beverage Attendant</h3>
+                            <p class="text-[#C72042] font-medium">Hotpot City, Bankstown</p>
+                        </div>
+                        <p class="text-gray-500">Mar 2022 – Present</p>
+                    </div>
+                    <ul class="mt-5 list-disc pl-6 space-y-3 text-[#323232]">
+                        <li>Delivering excellent customer service by taking orders, preparing drinks, and assisting guests with their dining experience.</li>
+                        <li>Maintaining buffet stock levels and ensuring food presentation standards were met.</li>
+                        <li>Working collaboratively in a fast-paced team environment.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="mb-20">
+            <h2 class="section-title text-4xl font-semibold mb-10 animate-on-scroll">Key Skills</h2>
+            <div class="space-y-6">
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-100">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Teamwork & Collaboration</h3>
+                    <p class="text-[#323232] leading-relaxed">Experienced in working within fast-paced hospitality teams to deliver consistent service and meet customer expectations.</p>
+                </div>
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-200">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Communication</h3>
+                    <p class="text-[#323232] leading-relaxed">Strong verbal communication skills developed through customer service roles, ensuring positive guest experiences and effective teamwork.</p>
+                </div>
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-300">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Problem Solving</h3>
+                    <p class="text-[#323232] leading-relaxed">Ability to adapt quickly and resolve service challenges, maintaining efficiency and customer satisfaction.</p>
+                </div>
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-400">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Time Management & Organisation</h3>
+                    <p class="text-[#323232] leading-relaxed">Successfully balanced part-time work with academic commitments, demonstrating reliability and discipline.</p>
+                </div>
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-500">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Attention to Detail</h3>
+                    <p class="text-[#323232] leading-relaxed">Ensured food safety, cleanliness, and quality standards were consistently met in line with workplace policies.</p>
+                </div>
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-600">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Digital Literacy</h3>
+                    <p class="text-[#323232] leading-relaxed">Confident in using technology to support learning and work, with a strong foundation for further development in ICT and Information Systems.</p>
+                </div>
+                <div class="skill-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-700">
+                    <h3 class="text-xl font-semibold text-[#C72042] mb-3">Professionalism & Responsibility</h3>
+                    <p class="text-[#323232] leading-relaxed">Trusted team member with a proven record of reliability, accountability, and commitment to high standards.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section id="achievements" class="mb-20">
+            <h2 class="section-title text-4xl font-semibold mb-10 animate-on-scroll">Achievements</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="cert-card bg-white rounded-3xl p-7 shadow-sm border border-gray-100 animate-on-scroll delay-100">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-red-100 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-file-pdf text-3xl text-red-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-xl">Certificate of Excellence</h3>
+                            <p class="text-gray-600 mt-1">Kickin'Inn</p>
+                            <p class="text-sm text-gray-500 mt-3">Issued: Dec 2025</p>
+                            <div class="mt-5 flex gap-3">
+                                <a href="https://raw.githubusercontent.com/nthn-trn/Hoan-Gia-Phu-Tran-Resume/main/CERTIFICATE.pdf" target="_blank" class="flex-1 text-center bg-[#C72042] text-white py-3 rounded-2xl hover:bg-[#a01a36]">View</a>
+                                <a href="https://raw.githubusercontent.com/nthn-trn/Hoan-Gia-Phu-Tran-Resume/main/CERTIFICATE.pdf" download class="flex-1 text-center border border-gray-300 py-3 rounded-2xl hover:bg-gray-50">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#323232] text-white py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h3 class="text-3xl font-semibold mb-8 animate-on-scroll">Get In Touch</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm mb-10">
+                <div>+61 481 570 157</div>
+                <div>AnthonyT.Cuisine@gmail.com</div>
+                <div>Bass Hill, NSW 2197</div>
+            </div>
+            <div class="mb-12">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="inline-flex items-center gap-3 bg-white text-[#323232] px-8 py-4 rounded-2xl hover:bg-gray-100 transition text-lg font-medium">
+                    <i class="fab fa-linkedin text-3xl"></i>
+                    <span>Connect on LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-[#C72042] text-white w-14 h-14 rounded-2xl flex items-center justify-center opacity-0 invisible z-50">
+        <i class="fas fa-arrow-up text-xl"></i>
+    </button>
+
+    <script>
+        // Scroll Animations with better staggering
+        function handleScrollAnimations() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        // Add a small extra delay based on order for better stagger
+                        setTimeout(() => {
+                            entry.target.classList.add('visible');
+                        }, index * 80);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: "-40px 0px -80px 0px"
+            });
+
+            elements.forEach(el => observer.observe(el));
+        }
+
+        // Back to Top Button - Fixed & Smooth
+        function initBackToTop() {
+            const btn = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 600) {
+                    btn.classList.remove('opacity-0', 'invisible');
+                    btn.classList.add('opacity-100', 'visible');
+                } else {
+                    btn.classList.add('opacity-0', 'invisible');
+                    btn.classList.remove('opacity-100', 'visible');
+                }
+            });
+
+            btn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Typewriter Reset
+        function initTypewriter() {
+            const name = document.getElementById('hero-name');
+            name.style.animation = 'none';
+            void name.offsetWidth;
+            name.style.animation = 'typing 4.2s steps(38, end) forwards, blink-caret .75s step-end infinite';
+        }
+
+        // Initialize
+        window.addEventListener('load', () => {
+            handleScrollAnimations();
+            initBackToTop();
+            initTypewriter();
+        });
+    </script>
+</body>
+</html>
